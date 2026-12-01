@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тимур Умаров — C++ / Qt разработчик</title>
+<style>
+  :root {
+    --text: #1f2933;
+    --muted: #62748c;
+    --accent: #2155a3;
+    --bg: #f6f8fa;
+    --card: #ffffff;
+    --border: #e2e8f0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .container { max-width: 860px; margin: 0 auto; padding: 40px 24px 64px; }
+  header.hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  .avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 3px solid var(--border);
+  }
+  @media (max-width: 560px) {
+    header.hero { flex-direction: column; text-align: center; }
+    .contacts { justify-content: center; }
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .role { color: var(--accent); font-size: 18px; font-weight: 600; margin-bottom: 16px; }
+  .contacts { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .contacts a { color: var(--accent); text-decoration: none; }
+  .contacts a:hover { text-decoration: underline; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 20px;
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 6px;
+    margin-bottom: 16px;
+  }
+  h3 { font-size: 16px; margin: 18px 0 4px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .skills li { margin-bottom: 8px; }
+  .period { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+  .stack {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: var(--bg);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  pre {
+    background: #0d1117;
+    color: #c9d1d9;
+    padding: 18px 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  code { font-family: "SF Mono", Consolas, "Courier New", monospace; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+</style>
+<base target="_blank">
+</head>
+<body>
+<div class="container">
+
+  <header class="hero">
+    <img class="avatar" src="avatar.jpg" alt="Тимур Умаров">
+    <div>
+      <h1>Тимур Умаров</h1>
+      <div class="role">C++ / Qt разработчик</div>
+      <ul class="contacts">
+        <li>Email: <a href="mailto:umaroffteymur@yandex.ru">umaroffteymur@yandex.ru</a></li>
+        <li>Telegram: <a href="https://t.me/type_cooper">@type_cooper</a></li>
+        <li>GitHub: <a href="https://github.com/MitTimmIch">MitTimmIch</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section>
+    <h2>О себе</h2>
+    <p>C++ разработчик с коммерческим опытом более 2 лет в продуктовой разработке.
+    Разрабатываю в среде Linux и поддерживаю кроссплатформенное многопоточное
+    POS-приложение для автоматизации розничной торговли (Windows, iOS, Android)
+    на Qt&nbsp;6 / QML. Отвечаю за пользовательский интерфейс, офлайн-синхронизацию
+    данных и интеграции с платёжными системами и онлайн-ККТ.</p>
+  </section>
+
+  <section>
+    <h2>Навыки</h2>
+    <ul class="skills">
+      <li><strong>Языки:</strong> C++17/20</li>
+      <li><strong>Qt 6:</strong> QML / Qt Quick, Core, Network, Multimedia, model/view, Q_PROPERTY</li>
+      <li><strong>Многопоточность:</strong> QThread, signals/slots, queued connections,
+        разделение UI / логики / транспорта</li>
+      <li><strong>Архитектура:</strong> FSM, Transaction Outbox, PIMPL</li>
+      <li><strong>Сеть и данные:</strong> REST API, HTTP/JSON, SQLite</li>
+      <li><strong>Платформы:</strong> COM, WinAPI, вендорские SDK ККТ и эквайринга</li>
+      <li><strong>Инструменты:</strong> CMake/QMake, Git, code review, техническая документация</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Опыт работы</h2>
+    <h3>Разработчик C++</h3>
+    <div class="period">Июль 2024 — сейчас</div>
+    <h3>Обязанности</h3>
+    <ul>
+      <li>Разработка в среде Linux и поддержка кроссплатформенного многопоточного
+        POS-приложения для автоматизации розничной торговли под Windows, iOS и Android.
+        Развитие пользовательского интерфейса и обеспечение работы приложения
+        в офлайн-режиме. Поддержка и развитие offline-first архитектуры приложения:
+        механизм синхронизации данных на основе Transaction Outbox Pattern.</li>
+    </ul>
+    <h3>Ключевые результаты и обязанности</h3>
+    <ul>
+      <li>Снизил количество обращений в техническую поддержку на <strong>70%</strong>:
+        совместно с командой переработал конечный автомат (FSM) синхронизации смен
+        POS-приложения и ККТ, устранив проблему рассинхронизации состояний.</li>
+      <li>Переработал юнит-тестирование проекта: это позволило выявить плавающий баг
+        с округлением копеек при передаче в ККТ, что устранило обращения клиентов
+        в техническую поддержку по этому вопросу.</li>
+      <li>Разработал для технической поддержки утилиту восстановления синхронизации
+        сущностей между локальной БД и сервером: диагностика и устранение
+        рассинхронизации ускорились вдвое.</li>
+      <li>Реализовал интеграции с эквайринговыми системами:
+        <ul>
+          <li>INPAS — через COM-интерфейс вендорской библиотеки DualConnector.dll
+            для Альфа-Банк, ВТБ, Точка банк, Т-Банк.</li>
+          <li>CRJ — по HTTP-протоколу (PBF-Group, Альфа-Банк).</li>
+        </ul>
+      </li>
+      <li>Интегрировал онлайн-ККТ Дримкас (Вики Принт 57Ф) через VikiDriver.</li>
+      <li>Реализовал возврат маркированных товаров по системе «Честный ЗНАК»
+        для ККТ Атол, Штрих, РР-Электро и Вики Принт 57Ф.</li>
+      <li>Участвовал в миграции системы сборки с QMake на CMake.</li>
+      <li>Совместно с командой провёл рефакторинг и оптимизацию приложения
+        на Android-смарт-кассах (Эвотор, Акси).</li>
+    </ul>
+    <h3>Работа в команде</h3>
+    <ul>
+      <li>Agile (Kanban)</li>
+      <li>Планирование и декомпозиция задач</li>
+      <li>Code review</li>
+      <li>Написание документации по проекту</li>
+    </ul>
+    <div class="stack"><strong>Стек:</strong> C++17/20, Qt 6 (QML, Core, Network, Multimedia),
+      многопоточность (QThread, signals/slots), SQLite, REST API, COM/WinAPI,
+      CMake/QMake, Git.</div>
+  </section>
+
+  <section>
+    <h2>Пример кода</h2>
+    <p>Фоновая задача, не блокирующая GUI: worker живёт в отдельном QThread, результаты
+    возвращаются в UI-поток через queued connection.</p>
+<pre><code>class SyncWorker : public QObject
+{
+    Q_OBJECT
+public slots:
+    void processOutbox()
+    {
+        auto result = syncPendingRecords();
+        emit finished(result);
+    }
+
+signals:
+    void finished(SyncResult result);
+
+private:
+    SyncResult syncPendingRecords();
+};
+auto* thread = new QThread;
+auto* worker = new SyncWorker;
+worker->moveToThread(thread);
+
+connect(thread, &QThread::started, worker, &SyncWorker::processOutbox);
+connect(worker, &SyncWorker::finished, ui, &MainWindow::onSyncFinished);
+connect(worker, &SyncWorker::finished, thread, &QThread::quit);
+connect(thread, &QThread::finished, worker, &QObject::deleteLater);
+connect(thread, &QThread::finished, thread, &QObject::deleteLater);
+
+thread->start();</code></pre>
+  </section>
+
+  <section>
+    <h2>Образование</h2>
+    <ul>
+      <li>Ростовская государственная консерватория им. С.&nbsp;В.&nbsp;Рахманинова — звукорежиссер(2018–2023)</li>
+      <li>Школа 21 (Сбер) — разработчик ПО (2025 — н.&nbsp;в.)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Языки</h2>
+    <ul>
+      <li>Русский — родной</li>
+      <li>Английский — B2</li>
+    </ul>
+  </section>
+
+</div>
+</body>
+</html>
